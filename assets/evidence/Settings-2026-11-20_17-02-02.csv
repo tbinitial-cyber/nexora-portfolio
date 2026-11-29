@@ -1,0 +1,15 @@
+﻿"Setting Name","Value","Description"
+"Premium features enabled","True","Indicates whether eDiscovery Premium features are enabled for the process. This value is determined by both the customer license level and whether the Premium features toggle is turned on within the case settings"
+"""All people and groups"" including unlicensed and on-premises users",false
+"""All people and groups"" including guest users",false
+"""All people and groups"" including shared Teams channels",false
+"""All people and groups"" including departed users",false
+Include categories,false
+Include query keywords report.,false
+Include partially indexed items,false
+"Estimate partially indexed items even in locations without hits","false","This setting is only applied when ""Include partially indexed items"" is set to true. If ""Include partially indexed items"" is set to false, this setting does not apply."
+Perform advanced indexing on partially indexed items,false
+Query language,None
+
+"Decryption of Messages","False","This parameter indicates whether encrypted email messages can be decrypted during eDiscovery processes."
+"Decryption of OneDrive SharePoint Items and Email Attachments","False","This parameter specifies whether encrypted documents stored in OneDrive and SharePoint, as well as email attachments, can be decrypted during eDiscovery processes."

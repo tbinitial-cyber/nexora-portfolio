@@ -1,0 +1,19 @@
+﻿"Job ID","ddfe5d0bd17e4c48ad832d31c40cfe7d","A unique identifier assigned to each eDiscovery process for support reference purposes."
+"Case Name","DSAR-2026-001-Vendor-and-Employee-Access-Request","The name assigned to the eDiscovery case."
+"Search Name","DSAR-2026-001-PII-Discovery","The name given to a specific search within an eDiscovery case at the time of the process run."
+"Is retry","No","This field indicates whether the current process is triggered by 'retry failed locations'. If the value is 'Yes,' it will contain the aggregated hit count, while the location reports will detail the failed locations."
+
+"Query","((Demo Vendor 0002 Group))"
+"StartTime (UTC)","11/20/2026 5:02:02 PM"
+"EndTime (UTC)","11/20/2026 5:02:42 PM"
+"SubmittedBySmtp","admin@tarunbhatiaabhi123gmail.onmicrosoft.com"
+
+"Security Filter"
+"Security Filter Applied","No","Indicates whether permission filters were applied during the search. ""Yes"" means filters were used to limit results based on specified criteria set by an admin in PowerShell."
+"Location Restriction","","The filters applied to limit the search to specific locations. To understand which mailboxes are being filtered, you can use the provided query with the 'Get-Mailbox -Filter' or 'Get-Recipient -Filter' cmdlets. For example, if the filter is ""Department -eq 'marketing'"", you can retrieve the relevant mailboxes by running a query like Get-Recipient -Filter ""Department -eq 'marketing'"". The output would list all mailboxes that were allowed to be searched."
+"Content Restriction","","The query used to filter content during the search. Content matching this query was included in the search results. The provided query can also be used to perform KQL searches."
+
+"ItemCount","3"
+"CompletedItemCount","3"
+"LocationCount","2"
+"CompletedLocationCount","2"
