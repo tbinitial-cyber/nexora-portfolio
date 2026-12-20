@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AsterHR DPDP Compliance Suite: Five-Module Operational Privacy Governance &amp; Workbook Architecture | LawXTech</title>
+  <meta name="description" content="Case Study #02 by Tarun Bhatia: An integrated five-workbook DPDP Act 2023 readiness suite for a simulated B2B Indian HRTech SaaS platform (AsterHR Technologies), covering 33 processing activities, 6 DPIAs, 8 vendors &amp; 11 DPA redlines, 29 retention classes, a 5-stage rights SOP, consent UX, and a 30-60-90 remediation roadmap.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <!-- Reading Progress Indicator -->
+  <div id="reading-progress"></div>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="container nav-inner">
+      <a href="/" class="nav-brand">
+        <span class="brand-badge">⚖️</span>
+        <span class="brand-name">LawXTech</span>
+        <span class="brand-domain">lawxtech.in</span>
+      </a>
+      <div class="nav-links">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/#domains" class="nav-link">Domains</a>
+        <a href="/#compliance-matrix" class="nav-link">Compliance Matrix</a>
+        <a href="/blog/index.html" class="nav-link active">Case Studies</a>
+        <a href="/#contact" class="nav-link">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a href="../assets/Tarun-Bhatia-Resume.pdf" target="_blank" class="btn btn-resume">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          Resume (PDF)
+        </a>
+        <button class="nav-mobile-btn" id="mobile-btn" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Editorial Article Header -->
+  <header class="article-header">
+    <div class="container-narrow">
+      <div class="article-meta-top">
+        <span class="post-pill pill-active">Case Study #02 · Operational GRC Suite</span>
+        <span style="font-size: 0.85rem; color: var(--text-3);">·</span>
+        <span class="post-read-time">📖 20 min read</span>
+        <span style="font-size: 0.85rem; color: var(--text-3);">·</span>
+        <span style="font-size: 0.85rem; color: var(--accent-cyan); font-weight: 600;">5 Linked Excel Workbooks on OneDrive</span>
+      </div>
+      <h1 class="article-h1">
+        AsterHR DPDP Compliance Suite: Five-Module Processing Register, DPIA, DPA Redline, Lifecycle &amp; Privacy Operations Architecture
+      </h1>
+      <p class="article-lead">
+        A complete, cross-linked five-workbook DPDP Act 2023 readiness suite engineered for a simulated Indian B2B HRTech SaaS platform (<strong>AsterHR Technologies Private Limited</strong>). Designed as a manual techno-legal governance engagement anchored to a <strong>29 November 2026</strong> legal baseline ahead of the <strong>13 May 2027</strong> statutory commencement milestone.
+      </p>
+      <div style="margin-top: 24px; display: flex; gap: 14px; flex-wrap: wrap;">
+        <a href="https://1drv.ms/f/c/4720569ff80dc33d/IgA3IrHltD9oRKKbVoeja3bJAY3gBVbYuNRHOCqdTDp-jyY?e=sQLXWJ" target="_blank" rel="noopener" class="btn btn-primary">
+          Open All 5 Excel Workbooks (OneDrive) ↗
+        </a>
+        <a href="#workbooks-hub" class="btn btn-outline">
+          Inspect Workbook Breakdown ↓
+        </a>
+      </div>
+      <div class="author-bar">
+        <div class="author-info">
+          <div class="author-avatar">TB</div>
+          <div>
+            <div class="author-name">Tarun Bhatia</div>
+            <div class="author-role">Data Privacy &amp; Cloud Governance Analyst | Techno-Legal Practitioner · LawXTech</div>
+          </div>
+        </div>
+        <div class="article-date-time">
+          Baseline: 29 November 2026 · 5 Modules · 41 Worksheets
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Article Layout with Sticky Table of Contents -->
+  <main class="container">
+    <div class="article-layout">
+
+      <!-- Sticky Sidebar TOC -->
+      <aside class="toc-sidebar">
+        <div class="toc-title">Table of Contents</div>
+        <nav class="toc-list">
+          <a href="#workbooks-hub" class="toc-link">0. OneDrive Workbooks Hub (5 Files)</a>
+          <a href="#executive-overview" class="toc-link">1. Executive Overview &amp; Scope</a>
+          <a href="#statutory-guardrails" class="toc-link">2. Statutory Baseline &amp; Guardrails</a>
+          <a href="#module-01" class="toc-link">3. Module 01: Master RoPA (33 PAs)</a>
+          <a href="#module-02" class="toc-link">4. Module 02: Privacy Risk &amp; DPIA Suite</a>
+          <a href="#dpia-deep-dive" class="toc-link sub">↳ 4.1 DPIA-01 (AI) &amp; DPIA-02 (Biometrics)</a>
+          <a href="#module-03" class="toc-link">5. Module 03: Vendors &amp; DPA Redlines</a>
+          <a href="#redline-playbook" class="toc-link sub">↳ 5.1 11-Clause Redline Playbook</a>
+          <a href="#module-04" class="toc-link">6. Module 04: Retention &amp; Rights SOP</a>
+          <a href="#rights-sop" class="toc-link sub">↳ 6.1 Branch 4A vs. 4B &amp; Rule 10/11</a>
+          <a href="#module-05" class="toc-link">7. Module 05: Notices, Consent &amp; Roadmap</a>
+          <a href="#cross-module-architecture" class="toc-link">8. Cross-Module Reconciliation &amp; Limits</a>
+        </nav>
+      </aside>
+
+      <!-- Main Long-Form Editorial Content -->
+      <article class="article-content">
+
+        <!-- ═══════════════════════════════════════════
+             0. ONEDRIVE WORKBOOKS HUB
+        ═══════════════════════════════════════════ -->
+        <section id="workbooks-hub">
+          <h2 style="margin-top: 0;">0. Live Workbooks Repository (OneDrive)</h2>
+          <p>
+            Because the five workbooks contain formula-driven dashboards, multi-tab registers, embedded bar charts, and cross-referenced statutory source tables, they are hosted externally in a shared OneDrive folder while this page documents the full architecture, legal reasoning, and control mechanics.
+          </p>
+
+          <div class="suite-kpi-grid">
+            <div class="suite-kpi-box">
+              <div class="suite-kpi-num">33</div>
+              <div class="suite-kpi-lbl">Processing Activities (PA-001 to PA-033)</div>
+            </div>
+            <div class="suite-kpi-box">
+              <div class="suite-kpi-num">6</div>
+              <div class="suite-kpi-lbl">Detailed DPIA Workstreams (4 Selected + 2 Cond.)</div>
+            </div>
+            <div class="suite-kpi-box">
+              <div class="suite-kpi-num">8 / 11</div>
+              <div class="suite-kpi-lbl">Vendor Archetypes &amp; DPA Redline Clauses</div>
+            </div>
+            <div class="suite-kpi-box">
+              <div class="suite-kpi-num">29</div>
+              <div class="suite-kpi-lbl">Record-Level Retention Classes (RET-01–23)</div>
+            </div>
+            <div class="suite-kpi-box">
+              <div class="suite-kpi-num">26</div>
+              <div class="suite-kpi-lbl">30-60-90 &amp; Pre-13 May Remediation Actions</div>
+            </div>
+            <div class="suite-kpi-box">
+              <div class="suite-kpi-num">331</div>
+              <div class="suite-kpi-lbl">Tracked Planned Evidence Pointers</div>
+            </div>
+          </div>
+
+          <div class="onedrive-hub">
+            <div class="onedrive-hub-top">
+              <div>
+                <div class="section-eyebrow" style="margin-bottom: 6px;">External Workbook Suite</div>
+                <h3 style="margin: 0 0 6px; font-size: 1.25rem; color: var(--text-0);">AsterHR DPDP Compliance Suite — Shared OneDrive Folder</h3>
+                <p style="margin: 0; font-size: 0.9rem; color: var(--text-2);">
+                  Access all five <code>.xlsx</code> workpapers directly in Microsoft OneDrive (view online in Excel for the web or download locally).
+                </p>
+              </div>
+              <a href="https://1drv.ms/f/c/4720569ff80dc33d/IgA3IrHltD9oRKKbVoeja3bJAY3gBVbYuNRHOCqdTDp-jyY?e=sQLXWJ" target="_blank" rel="noopener" class="btn btn-primary">
+                Open OneDrive Folder ↗
+              </a>
+            </div>
+
+            <div class="workbook-grid">
+              <!-- Workbook 01 -->
+              <div class="workbook-card">
+                <div class="wb-top">
+                  <span class="wb-mod">Module 01</span>
+                  <span class="wb-ver">v3.3 Final · 7 Sheets</span>
+                </div>
+                <div class="wb-title">Master Processing Activity Register (RoPA)</div>
+                <div class="wb-file">01_AsterHR_Master_Processing_Activity_Register.xlsx</div>
+                <div class="wb-desc">
+                  33 processing activities mapped by DF/Processor boundary, Data Principals, DPDP grounds, systems, hosting footprint, 136 planned evidence items, and 20 open validation items.
+                </div>
+                <div class="wb-meta">
+                  <span>83 KB · Excel (.xlsx)</span>
+                  <a href="https://1drv.ms/f/c/4720569ff80dc33d/IgA3IrHltD9oRKKbVoeja3bJAY3gBVbYuNRHOCqdTDp-jyY?e=sQLXWJ" target="_blank" rel="noopener" class="wb-link">Open in OneDrive ↗</a>
+                </div>
+              </div>
+
+              <!-- Workbook 02 -->
+              <div class="workbook-card">
+                <div class="wb-top">
+                  <span class="wb-mod">Module 02</span>
+                  <span class="wb-ver">v2.4 Final · 8 Sheets</span>
+                </div>
+                <div class="wb-title">Privacy Risk Assessment &amp; DPIA Suite</div>
+                <div class="wb-file">02_AsterHR_DPIA_Suite.xlsx</div>
+                <div class="wb-desc">
+                  Internal 5×5 scoring method, 33-activity DPIA triage, drafted workpapers for AI ticket summarisation (PA-013) &amp; biometric attendance (PA-016), plus 4 queued workstreams.
+                </div>
+                <div class="wb-meta">
+                  <span>58 KB · Excel (.xlsx)</span>
+                  <a href="https://1drv.ms/f/c/4720569ff80dc33d/IgA3IrHltD9oRKKbVoeja3bJAY3gBVbYuNRHOCqdTDp-jyY?e=sQLXWJ" target="_blank" rel="noopener" class="wb-link">Open in OneDrive ↗</a>
+                </div>
+              </div>
+
+              <!-- Workbook 03 -->
+              <div class="workbook-card">
+                <div class="wb-top">
+                  <span class="wb-mod">Module 03</span>
+                  <span class="wb-ver">v2.4 Final · 8 Sheets</span>
+                </div>
+                <div class="wb-title">Third-Party Governance &amp; DPA Redline Playbook</div>
+                <div class="wb-file">03_AsterHR_Third_Party_Governance.xlsx</div>
+                <div class="wb-desc">
+                  8 vendor archetypes (Azure, LLM API, BGV, Helpdesk, Payment, CRM, Email/Webinar, Web Analytics), 15-clause DPA gap matrix, 11 redline clauses, and RBI payment-chain split.
+                </div>
+                <div class="wb-meta">
+                  <span>68 KB · Excel (.xlsx)</span>
+                  <a href="https://1drv.ms/f/c/4720569ff80dc33d/IgA3IrHltD9oRKKbVoeja3bJAY3gBVbYuNRHOCqdTDp-jyY?e=sQLXWJ" target="_blank" rel="noopener" class="wb-link">Open in OneDrive ↗</a>
+                </div>
+              </div>
+
+              <!-- Workbook 04 -->
+              <div class="workbook-card">
+                <div class="wb-top">
+                  <span class="wb-mod">Module 04</span>
+                  <span class="wb-ver">v4.1 Final · 10 Sheets</span>
+                </div>
+                <div class="wb-title">Data Lifecycle, Retention &amp; Rights SOP</div>
+                <div class="wb-file">04_AsterHR_Data_Lifecycle_Retention_Rights.xlsx</div>
+                <div class="wb-desc">
+                  29 record-level retention classes, 18 guardrails, Legal Hold &amp; Disposal Logs, 5-stage Rights SOP (Branch 4A vs. 4B), processor cascade, and 10 synthetic rights test cases.
+                </div>
+                <div class="wb-meta">
+                  <span>74 KB · Excel (.xlsx)</span>
+                  <a href="https://1drv.ms/f/c/4720569ff80dc33d/IgA3IrHltD9oRKKbVoeja3bJAY3gBVbYuNRHOCqdTDp-jyY?e=sQLXWJ" target="_blank" rel="noopener" class="wb-link">Open in OneDrive ↗</a>
+                </div>
+              </div>
+
+              <!-- Workbook 05 -->
+              <div class="workbook-card">
+                <div class="wb-top">
+                  <span class="wb-mod">Module 05</span>
+                  <span class="wb-ver">v2.1 Final · 8 Sheets</span>
+                </div>
+                <div class="wb-title">Privacy Operations, Notices &amp; 30-60-90 Roadmap</div>
+                <div class="wb-file">05_AsterHR_Privacy_Operations_Notices_Remediation.xlsx</div>
+                <div class="wb-desc">
+                  6 audience-specific itemised notices (35 sections, English + 22 Eighth Schedule languages), fail-closed Consent UX spec, 25 test cases, 16 RACI workstreams, and 26 roadmap actions.
+                </div>
+                <div class="wb-meta">
+                  <span>79 KB · Excel (.xlsx)</span>
+                  <a href="https://1drv.ms/f/c/4720569ff80dc33d/IgA3IrHltD9oRKKbVoeja3bJAY3gBVbYuNRHOCqdTDp-jyY?e=sQLXWJ" target="_blank" rel="noopener" class="wb-link">Open in OneDrive ↗</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════
+             1. EXECUTIVE OVERVIEW
+        ═══════════════════════════════════════════ -->
+        <section id="executive-overview">
+          <h2>1. Executive Overview &amp; Engagement Scope</h2>
+          <p>
+            While <a href="/blog/nexora-purview-dpdp-architecture.html" style="color: var(--accent-cyan); text-decoration: underline;">Case Study #01 (Nexora Consulting)</a> demonstrated <strong>technical cloud control execution</strong> inside Microsoft Entra ID, Azure RBAC, and Microsoft Purview, a complete privacy programme also requires the <strong>operational GRC and legal engineering layer</strong>: knowing what personal data exists by processing purpose, where the organisation acts as a Data Fiduciary versus a Data Processor, which vendor clauses expose the business, when specific record classes expire, and how Data Principal rights and notices operate end-to-end.
+          </p>
+          <p>
+            <strong>AsterHR Technologies Private Limited</strong> is a simulated Indian B2B HRTech SaaS platform (~45,000 hosted client employees and ~180 internal staff) engineered to demonstrate that operational layer across five tightly linked Excel workbooks. Every ID across Modules 01 through 05—<code>PA-001</code>–<code>PA-033</code>, <code>DPIA-ASTERHR-2026-01</code>–<code>06</code>, <code>VND-01</code>–<code>VND-08</code>, <code>RL-01</code>–<code>RL-11</code>, <code>RET-01</code>–<code>RET-23</code>, <code>DPR-SIM-001</code>–<code>010</code>, and <code>RMD-001</code>–<code>RMD-026</code>—reconciles across modules.
+          </p>
+          <div class="callout callout-warning">
+            <strong>Simulation &amp; Methodology Boundaries (Explicitly Enforced Across All 5 Workbooks):</strong><br>
+            1. <strong>Simulated Portfolio Scenario:</strong> All entities, personnel, client counts, vendor archetypes, hosting locations, and test cases are fictional assumptions unless separately evidenced. No real personal data or signed provider contract is represented as reviewed.<br>
+            2. <strong>Manual Privacy-Governance Engagement (No Automated Scanner):</strong> Unlike automated cloud discovery labs, this suite models a structured governance engagement built from stakeholder interviews, questionnaires, data-flow workshops, contract reviews, and system-owner confirmation—no crawler, scanner, or packet-capture tool is claimed.<br>
+            3. <strong>Pre-Live Baseline (29 November 2026):</strong> All 331 evidence items start as <em>Planned</em>, all 25 Consent UX tests start as <em>Not Run</em>, and high-risk AI and biometric workflows are explicitly gated as <em>Not approved for live personal data</em>.
+          </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════
+             2. STATUTORY BASELINE & GUARDRAILS
+        ═══════════════════════════════════════════ -->
+        <section id="statutory-guardrails">
+          <h2>2. Statutory Baseline, Phased Commencement &amp; Legal Guardrails</h2>
+          <p>
+            A recurring failure in generic DPDP templates is misstating commencement dates, misapplying statutory clauses, or inventing universal mandates (such as claiming every company must perform a statutory DPIA or retain all HR records for 8 years). This suite anchors every decision to primary Indian Gazette instruments as at <strong>29 November 2026</strong> (165 days prior to the <strong>13 May 2027</strong> milestone):
+          </p>
+
+          <div class="compliance-matrix-wrap" style="margin: 24px 0 32px;">
+            <table class="compliance-table">
+              <thead>
+                <tr>
+                  <th>Source ID</th>
+                  <th>Instrument / Authority</th>
+                  <th>Key Provisions Used in Suite</th>
+                  <th>Commencement / Status (29 Nov 2026)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="matrix-sec">SRC-01</span></td>
+                  <td><strong>Digital Personal Data Protection Act, 2023</strong></td>
+                  <td>Sections 4–9 (Grounds, Notice, Consent, Legitimate Uses, Fiduciary/Processor Duties, Children/Lawful Guardians), 10 (SDF), 11–14 (Rights &amp; Grievance), 16–17 (Cross-border &amp; Exemptions).</td>
+                  <td>Read with phased commencement notifications below.</td>
+                </tr>
+                <tr>
+                  <td><span class="matrix-sec">SRC-02</span></td>
+                  <td><strong>G.S.R. 843(E)</strong> (13 Nov 2025)</td>
+                  <td>Phased statutory commencement notification under Section 1(2).</td>
+                  <td><strong>13 Nov 2026:</strong> Sec 6(9) &amp; 27(1)(d) in force.<br><strong>13 May 2027:</strong> Secs 3–17 (excl. 6(9)) scheduled.</td>
+                </tr>
+                <tr>
+                  <td><span class="matrix-sec">SRC-03 / SRC-08</span></td>
+                  <td><strong>DPDP Rules, 2025 — G.S.R. 846(E)</strong> &amp; <strong>Corrigendum G.S.R. 892(E)</strong></td>
+                  <td>Rule 3 (Notice), Rule 4 (Consent Manager), Rule 6 (Safeguards &amp; 1-yr security logs), Rule 7 (Breach), Rule 8 (Retention/Seventh Schedule), Rule 9 (DPO/Business Contact), Rules 10–12 (Children/Guardians), Rule 13 (SDF DPIA/Audit), Rule 14 (Rights/≤90d Grievance).</td>
+                  <td><strong>13 Nov 2026:</strong> Rule 4 in force.<br><strong>13 May 2027:</strong> Rules 3, 5–16, 22–23 scheduled.</td>
+                </tr>
+                <tr>
+                  <td><span class="matrix-sec">SRC-07</span></td>
+                  <td><strong>S.O. 5458(E)</strong> (Dated 5 Oct / Pub. 6 Oct 2026)</td>
+                  <td>Removal of Difficulties Order clarifying Section 9(1) wording for persons with disabilities who have a lawful guardian, and replacing "audit" with "data audit" in Section 10(2)(c)(ii).</td>
+                  <td>Does not amend Section 10(2)(c)(i) DPIA or alter commencement dates.</td>
+                </tr>
+                <tr>
+                  <td><span class="matrix-sec">SRC-04 / SRC-05</span></td>
+                  <td><strong>Companies Act, 2013 s.128(5)</strong> &amp; <strong>CGST Act, 2017 s.36</strong></td>
+                  <td>8 financial years for company books of account/vouchers; 72 months from annual-return due date for registered-person GST records.</td>
+                  <td>In force; applied strictly to qualifying accounting/tax classes—never as a blanket HR period.</td>
+                </tr>
+                <tr>
+                  <td><span class="matrix-sec">EXT-01 / 07 / 08</span></td>
+                  <td><strong>RBI Payment &amp; Cyber Directions</strong> (Nov 2026)</td>
+                  <td>RBI PA Master Direction 2025 (updated 11 Nov 2026), Non-bank PSO Cyber Resilience (5 Nov 2026), Card-based Transaction Directions (27 Nov 2026).</td>
+                  <td>Mapped in Module 03 (<code>VND-05</code> / <code>RL-10</code>) &amp; Module 04 (<code>RET-22</code>).</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="callout callout-legal">
+            <strong>Seven Statutory Guardrails Built Into Every Workbook:</strong>
+            <ul style="margin: 10px 0 0 18px; list-style: disc; font-size: 0.94rem;">
+              <li><strong>No Misuse of Section 7(b) or Contracts:</strong> Section 7(b) applies to State subsidies/benefits/services—never private-employer legal obligations (use <code>Section 7(d)</code> strictly for mandatory disclosures to the State, or <code>Section 7(i)</code> for employment). Contractual necessity and <code>Section 8(2)</code> processor contracts are not standalone DPDP processing grounds.</li>
+              <li><strong>Section 7(a) ≠ Blanket Consent:</strong> Section 7(a) applies only where a Data Principal voluntarily provides personal data for a specified purpose without indicating non-consent—not to passive CCTV filming or employee-submitted adult-dependant details.</li>
+              <li><strong>Voluntary DPIA vs. Statutory SDF Mandate:</strong> Under <code>Section 10(2)(c)(i)</code> and <code>Rule 13(1)</code>, formal periodic DPIAs apply to notified Significant Data Fiduciaries (SDFs). AsterHR is assumed not notified as an SDF; Module 02 uses internal risk-based screening.</li>
+              <li><strong>Preference Centre ≠ Registered Consent Manager:</strong> <code>Section 6(9)</code> and <code>Rule 4</code> (in force 13 Nov 2026) govern Board-registered Consent Managers, not AsterHR's own first-party cookie/preference banner.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════
+             3. MODULE 01 — MASTER ROPA
+        ═══════════════════════════════════════════ -->
+        <section id="module-01">
+          <h2>3. Module 01: Master Processing Activity Register (33 Activities)</h2>
+          <p>
+            Workbook: <code>01_AsterHR_Master_Processing_Activity_Register.xlsx</code> (<code>v3.3 Final</code>, 7 tabs: <em>Start Here, Master Register, Legal Basis Guide, Retention Guide, Evidence Register, Validation Queue, Sources</em>).
+          </p>
+          <p>
+            Rather than treating a Record of Processing Activities (RoPA) as an application list, Module 01 models <strong>33 distinct processing-purpose records (<code>PA-001</code> to <code>PA-033</code>)</strong>—including <code>PA-033</code> added specifically to segregate AsterHR's internal corporate/workforce backups (Data Fiduciary) from <code>PA-026</code> hosted customer-tenant backups (Data Processor).
+          </p>
+
+          <div class="compliance-matrix-wrap" style="margin: 24px 0 32px;">
+            <table class="compliance-table">
+              <thead>
+                <tr>
+                  <th>Domain Cluster</th>
+                  <th>PA IDs</th>
+                  <th>AsterHR Role Split</th>
+                  <th>Primary DPDP Grounds / Highlights</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>People, HR, Benefits &amp; Exit</strong></td>
+                  <td><span class="matrix-sec">PA-001–004, 011, 015, 021, 028–029, 032</span></td>
+                  <td><strong>Data Fiduciary</strong> (BGV agency / insurers assessed separately)</td>
+                  <td><code>Sec 7(i)</code> employment; <code>Sec 7(a)</code> applicant supply; <code>Sec 6</code> optional talent pool / BGV; <code>PA-015</code> flags adult dependants as independent Data Principals + <code>Sec 9 / Rules 10–12</code> for children/guardians.</td>
+                </tr>
+                <tr>
+                  <td><strong>SaaS Core Product &amp; Hosting</strong></td>
+                  <td><span class="matrix-sec">PA-006, 007, 016, 017, 023, 024, 026</span></td>
+                  <td><strong>Data Processor</strong> (customer employer is DF; DF only for own admin/billing contacts)</td>
+                  <td>Customer's <code>Sec 4</code> ground + AsterHR <code>Sec 8(2)</code> instructions. Covers 45k client payroll records, biometric/geo-fenced attendance, statutory PF/ESI/tax filing, SSO/SCIM, migrations, and DR vaults.</td>
+                </tr>
+                <tr>
+                  <td><strong>AI &amp; Product Telemetry</strong></td>
+                  <td><span class="matrix-sec">PA-013, PA-025</span></td>
+                  <td><strong>Processor</strong> for client-instructed tickets/telemetry; <strong>DF</strong> if any independent reuse</td>
+                  <td><code>PA-013</code> (LLM ticket summarisation) gated from live personal data until ZDR, no-training, geography, and pre-API redaction are verified.</td>
+                </tr>
+                <tr>
+                  <td><strong>Commercial, Marketing &amp; Web</strong></td>
+                  <td><span class="matrix-sec">PA-005, 008–010, 018–020, 027</span></td>
+                  <td><strong>Data Fiduciary</strong> (<code>VND-05</code> payment split by PA/PG/Acquirer leg)</td>
+                  <td>Unbundles webinar/demo requests (<code>Sec 7(a)</code>) from promotional marketing (<code>Sec 6</code>); distinguishes cookie categories from statutory exemptions; isolates non-accounting CRM from tax books.</td>
+                </tr>
+                <tr>
+                  <td><strong>Security, Legal, Privacy &amp; Resilience</strong></td>
+                  <td><span class="matrix-sec">PA-012, 014, 022, 030, 031, 033</span></td>
+                  <td><strong>Dual / DF</strong> (Internal corporate logs &amp; backups <code>PA-033</code> kept strictly separate)</td>
+                  <td>Maps <code>Rule 6(1)(e)</code> security logs, <code>Sec 8(6)/Rule 7</code> breach response, <code>Sec 17(1)(a)/(c)</code> exemptions, <code>Sec 11–14</code> rights intake, and <code>Sec 6(10)</code> consent proofs.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>
+            <strong>Module 01 Snapshot &amp; Validation Discipline:</strong> Across the 33 activities, internal risk triage identifies <strong>3 Critical, 21 High, and 9 Moderate</strong> inherent-risk activities, feeding <strong>136 planned evidence references</strong> and a dedicated <strong>Validation Queue (<code>VQ-001</code> to <code>VQ-020</code>, 7 Critical)</strong> tracking open legal/technical assumptions such as UIDAI Aadhaar necessity (<code>VQ-003</code>), adult-dependant notice/lawful basis (<code>VQ-006</code>), and LLM ZDR verification (<code>VQ-005</code>).
+          </p>
+        </section>
+
+        <!-- ═══════════════════════════════════════════
+             4. MODULE 02 — PRIVACY RISK & DPIA SUITE
+        ═══════════════════════════════════════════ -->
+        <section id="module-02">
+          <h2>4. Module 02: Privacy Risk Assessment &amp; DPIA Suite</h2>
+          <p>
+            Workbook: <code>02_AsterHR_DPIA_Suite.xlsx</code> (<code>v2.4 Final</code>, 8 tabs: <em>Start Here, Risk Method, DPIA Triage, DPIA-01 AI Support, DPIA-02 Biometrics, DPIA-03-06 Queue, Evidence &amp; Decisions, Sources &amp; Legal</em>).
+          </p>
+          <p>
+            Module 02 screens all 33 Module 01 activities using a transparent <strong>5×5 qualitative Likelihood × Impact framework</strong> (explicitly documented as an internal risk-governance model, not a statutory scoring formula). Triage classifies the 33 activities into:
+          </p>
+          <ul>
+            <li><strong>4 Selected Detailed DPIAs + 2 Conditional Workstreams (6 total):</strong>
+              <code>DPIA-ASTERHR-2026-01</code> (<code>PA-013</code> AI Support — drafted),
+              <code>DPIA-ASTERHR-2026-02</code> (<code>PA-016</code> Biometrics — drafted),
+              <code>DPIA-ASTERHR-2026-03</code> (<code>PA-006</code> Multi-Tenant Payroll incl. associated <code>PA-026</code> Customer Backups &amp; DR — queued),
+              <code>DPIA-ASTERHR-2026-04</code> (<code>PA-012</code> Security Logging — queued),
+              <code>DPIA-ASTERHR-2026-05</code> (<code>PA-022</code> Breach Management — conditional), and
+              <code>DPIA-ASTERHR-2026-06</code> (<code>PA-030</code> Legal Claims &amp; Holds — conditional).</li>
+            <li><strong>2 Enhanced Screenings:</strong> <code>PA-015</code> (Employee group health insurance — child/guardian <code>Section 9 / Rules 10–12</code> and adult-dependant notice/lawful-basis verification) and <code>PA-033</code> (Internal corporate backups — elevated to match High inherent risk and verify vault segregation from <code>PA-026</code>).</li>
+            <li><strong>25 Documented Screenings:</strong> Standard activities with explicit re-screen triggers and <strong>38 tracked evidence pointers</strong>.</li>
+          </ul>
+
+          <h3 id="dpia-deep-dive">4.1 Drafted Workpapers: DPIA-01 (AI Support) &amp; DPIA-02 (Biometrics)</h3>
+          <div class="compliance-matrix-wrap" style="margin: 20px 0 32px;">
+            <table class="compliance-table">
+              <thead>
+                <tr>
+                  <th>DPIA Ref &amp; PA</th>
+                  <th>Key Risks Identified (5×5 Inherent)</th>
+                  <th>Required Safeguards &amp; Live-Data Gate</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <span class="matrix-sec">DPIA-ASTERHR-2026-01</span><br>
+                    <strong>AI-Assisted Support Ticket Summarisation</strong> (<code>PA-013</code>)
+                  </td>
+                  <td>
+                    • <code>RSK-AI-01</code> (<strong>20 Critical</strong>): Unintended PAN/bank/health PII in free-text tickets or attachments.<br>
+                    • <code>RSK-AI-02</code> (<strong>20 Critical</strong>): Provider prompt retention, abuse-monitoring logs, or model training.<br>
+                    • <code>RSK-AI-03</code> (<strong>12 High</strong>): Unmapped overseas inference/support.<br>
+                    • <code>RSK-AI-04</code> (<strong>12 High</strong>): Purpose creep / cross-tenant reuse.
+                  </td>
+                  <td>
+                    <strong>Status: Not approved for live personal data.</strong><br>
+                    Requires pre-API minimisation &amp; OCR/attachment exclusion by default, verified SKU-specific ZDR &amp; no-training contract terms, mapped regions, human-in-the-loop review, and explicit customer instruction.
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="matrix-sec">DPIA-ASTERHR-2026-02</span><br>
+                    <strong>Client Biometric &amp; Geo-Fenced Attendance</strong> (<code>PA-016</code>)
+                  </td>
+                  <td>
+                    • <code>RSK-BIO-01</code> (<strong>20 Critical</strong>): Irreversible biometric template compromise.<br>
+                    • <code>RSK-BIO-02</code> (<strong>16 High</strong>): Background or excessive GPS tracking.<br>
+                    • <code>RSK-BIO-04</code> (<strong>15 High</strong>): Cross-tenant exposure (~45k end-users).<br>
+                    • <code>RSK-BIO-03 / 05</code> (<strong>12 High</strong>): No non-biometric fallback; false match/spoof wage impact.
+                  </td>
+                  <td>
+                    <strong>Status: Not approved for live biometric use.</strong><br>
+                    Requires discarding raw images immediately, cancellable/revocable templates, foreground-only GPS purged post-reconciliation, badge/PIN/supervisor fallback, negative cross-tenant isolation tests, and Impact-5 Executive Sponsor sign-off.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════
+             5. MODULE 03 — THIRD-PARTY GOVERNANCE
+        ═══════════════════════════════════════════ -->
+        <section id="module-03">
+          <h2>5. Module 03: Third-Party Governance &amp; DPA Redline Playbook</h2>
+          <p>
+            Workbook: <code>03_AsterHR_Third_Party_Governance.xlsx</code> (<code>v2.4 Final</code>, 8 tabs: <em>Start Here, Vendor Register, Role &amp; Flow Map, DPA Assessment, Redline Playbook, Evidence Register, Action Tracker, Sources &amp; Legal</em>).
+          </p>
+          <p>
+            Module 03 maps <strong>8 anonymised vendor archetypes (<code>VND-01</code> to <code>VND-08</code>)</strong> against a <strong>15-clause simulated DPA baseline</strong>, exposing <strong>29 Missing clauses</strong> and <strong>48 Partial clauses</strong>, backed by <strong>64 planned evidence requests</strong> and <strong>20 open negotiation actions</strong>. A core legal principle enforced here is that a vendor's primary India cloud region does not prove backups, telemetry, support, or subprocessors stay in India—and a single provider may act as a Processor on one data flow and an Independent Data Fiduciary on another.
+          </p>
+
+          <div class="compliance-matrix-wrap" style="margin: 24px 0 32px;">
+            <table class="compliance-table">
+              <thead>
+                <tr>
+                  <th>Vendor ID</th>
+                  <th>Archetype &amp; Linked PAs</th>
+                  <th>Risk Tier</th>
+                  <th>DPA Gaps (Missing / Partial)</th>
+                  <th>Posture &amp; Key Pre-Live Gate</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="matrix-sec">VND-01</span></td>
+                  <td><strong>Microsoft Azure</strong> (<code>PA-002, 006, 012, 016, 023, 024, 026, 033</code>)</td>
+                  <td>High</td>
+                  <td>0 Missing · 1 Partial</td>
+                  <td><strong>Clarify / Evidence:</strong> Verify exact SKU DPA, paired DR region, support access, and backup segregation.</td>
+                </tr>
+                <tr>
+                  <td><span class="matrix-sec">VND-02</span></td>
+                  <td><strong>Enterprise LLM API Provider</strong> (<code>PA-013</code>)</td>
+                  <td style="color: #fca5a5; font-weight: 700;">Critical</td>
+                  <td>10 Missing · 3 Partial</td>
+                  <td><strong>Redline Required (Blocked):</strong> No live personal data until no-training terms, ZDR SKU verification, abuse-log retention, and region are evidenced.</td>
+                </tr>
+                <tr>
+                  <td><span class="matrix-sec">VND-03</span></td>
+                  <td><strong>Third-Party BGV Agency</strong> (<code>PA-011</code>)</td>
+                  <td>High</td>
+                  <td>7 Missing · 6 Partial</td>
+                  <td><strong>Redline Required:</strong> Execute Sec 8(2) DPA, audit field-verifier chain, prohibit independent DB monetisation, enforce purge proof.</td>
+                </tr>
+                <tr>
+                  <td><span class="matrix-sec">VND-04</span></td>
+                  <td><strong>Cloud Helpdesk SaaS</strong> (<code>PA-007, 013</code>)</td>
+                  <td>High</td>
+                  <td>0 Missing · 10 Partial</td>
+                  <td><strong>Clarify / Evidence:</strong> Attachment expiry, remote-assist controls, 24h breach escalation, follow-the-sun support geography.</td>
+                </tr>
+                <tr>
+                  <td><span class="matrix-sec">VND-05</span></td>
+                  <td><strong>Payment Provider (PA / PG / Acquirer)</strong> (<code>PA-005, 027</code>)</td>
+                  <td>High</td>
+                  <td>0 Missing · 11 Partial</td>
+                  <td><strong>Clarify / Evidence:</strong> Classify legal entity per leg (PA vs. PG vs. Acquirer), verify RBI PA/PSO status (<code>EXT-01/07/08</code>) and PCI DSS boundary.</td>
+                </tr>
+                <tr>
+                  <td><span class="matrix-sec">VND-06</span></td>
+                  <td><strong>Cloud CRM &amp; Revenue SaaS</strong> (<code>PA-005, 008, 018, 019</code>)</td>
+                  <td>Moderate</td>
+                  <td>0 Missing · 7 Partial</td>
+                  <td><strong>Clarify / Evidence:</strong> Verify US residency/support, deletion &amp; suppression sync, and GDPR/UK transfer mechanism where applicable.</td>
+                </tr>
+                <tr>
+                  <td><span class="matrix-sec">VND-07</span></td>
+                  <td><strong>Email Campaign &amp; Webinar SaaS</strong> (<code>PA-008, 020</code>)</td>
+                  <td>Moderate</td>
+                  <td>3 Missing · 5 Partial</td>
+                  <td><strong>Redline Required:</strong> Withdrawal/suppression sync, recording consent, transcription/AI toggles, CDN/recording expiry.</td>
+                </tr>
+                <tr>
+                  <td><span class="matrix-sec">VND-08</span></td>
+                  <td><strong>Web Analytics &amp; Tagging SaaS</strong> (<code>PA-009, 025</code>)</td>
+                  <td>Moderate</td>
+                  <td>9 Missing · 5 Partial</td>
+                  <td><strong>Redline Required:</strong> Prohibit ad/identity-graph monetisation; enforce fail-closed consent tag gating (<code>CT-008/009</code>).</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 id="redline-playbook">5.1 11-Clause DPA Redline Playbook (<code>RL-01</code> to <code>RL-11</code>)</h3>
+          <p>
+            Every redline item pairs the common pro-vendor trap with AsterHR's proposed contract wording, a commercially realistic fallback, and concrete acceptance tests (explicitly noting that 24h breach SLAs, 5-business-day rights assistance, 30-day active purge, and 90-day immutable backup expiry are negotiated contract SLAs—not invented DPDP statutory deadlines):
+          </p>
+          <ul>
+            <li><strong><code>RL-01</code> Scope &amp; Role Split:</strong> Restricts processing to Schedule A documented instructions; requires segregating any vendor-determined purpose as an independent Data Fiduciary flow.</li>
+            <li><strong><code>RL-02</code> No AI Training &amp; ZDR:</strong> Prohibits training/fine-tuning on prompts, completions, or tickets; requires verified ZDR or documented minimal-retention exception before live use.</li>
+            <li><strong><code>RL-03</code> Security Safeguards &amp; Rule 6 Schedule:</strong> Maps encryption, MFA, least privilege, vulnerability management, and Rule 6(1)(e) security-log retention to an auditable Security Exhibit.</li>
+            <li><strong><code>RL-04</code> Breach Escalation (24h SLA):</strong> Rejects generic 72h vendor-to-AsterHR delay; mandates ≤24h notice (36h Tier-1 hyperscaler fallback with automated SIEM alerts) so downstream Data Fiduciaries can meet statutory duties.</li>
+            <li><strong><code>RL-05</code> Subprocessor Flow-Down:</strong> 30 days' advance notice, 15-day reasonable objection window, and full flow-down liability.</li>
+            <li><strong><code>RL-06</code> &amp; <code>RL-07</code> Rights Assistance &amp; Return/Deletion:</strong> 1-business-day acknowledgement / 5-business-day assistance SLA; 30-day return &amp; active erasure, subprocessor cascade, and ≤90-day rolling backup expiry with mandatory restore re-deletion.</li>
+            <li><strong><code>RL-08</code>, <code>RL-09</code>, <code>RL-10</code>, <code>RL-11</code>:</strong> Full regional/remote-access transparency without falsely claiming Section 16 mandates blanket India-only localisation; incident-triggered audit rights; RBI Payment-Chain Role Split (<code>EXT-01/07/08</code>); and privileged support-session controls.</li>
+          </ul>
+        </section>
+
+        <!-- ═══════════════════════════════════════════
+             6. MODULE 04 — DATA LIFECYCLE & RIGHTS SOP
+        ═══════════════════════════════════════════ -->
+        <section id="module-04">
+          <h2>6. Module 04: Data Lifecycle, Retention &amp; Data Principal Rights SOP</h2>
+          <p>
+            Workbook: <code>04_AsterHR_Data_Lifecycle_Retention_Rights.xlsx</code> (<code>v4.1 Final</code>, 10 tabs: <em>Start Here, Retention Schedule, Rule &amp; Exceptions, Legal Hold Register, Erasure &amp; Disposal Log, Rights Request Register, Rights Workflow, Processor Cascade, Evidence Register, Sources &amp; Legal</em>).
+          </p>
+          <p>
+            Module 04 eliminates the common mistake of assigning a blanket "8-year retention" period across all HR, CRM, and SaaS records. Instead, it establishes <strong>29 granular record-level retention classes (<code>RET-01</code> to <code>RET-23</code>, including sub-classes <code>RET-13A–C</code>, <code>RET-15A–D</code>, and <code>RET-16A–B</code>)</strong> mapping 33/33 Module 01 activities:
+          </p>
+          <ul>
+            <li><strong>3 Statutory Classes:</strong> <code>RET-01</code> Company books &amp; vouchers (8 financial years under Companies Act <code>s.128(5)</code>), <code>RET-02</code> GST books &amp; tax accounts (72 months under CGST <code>s.36</code>), and <code>RET-03</code> Security logs &amp; audit trails (1 year minimum under DPDP <code>Rule 6(1)(e)</code>, with an internal 13-month operational buffer).</li>
+            <li><strong>10 Hybrid / Contractual Classes:</strong> Separating statutory registers from working HR files (<code>RET-06</code>), customer SaaS &amp; backup lifecycles (<code>RET-09</code>: 30-day active purge, ≤90-day backup expiry), incident files (<code>RET-15B</code>), legal-hold files (<code>RET-15C</code> — requiring a genuine <code>s.17(1)(a)</code> / <code>s.7(d)-(e)</code> basis, never a bare "legal hold" label), consent proof logs under <code>Section 6(10)</code> (<code>RET-15D</code>), IAM credentials (<code>RET-17</code>), vendor contracts (<code>RET-21</code>), and RBI payment-chain tokens/references (<code>RET-22</code>).</li>
+            <li><strong>16 Proposed Internal Policy Classes:</strong> Including 6-month unsuccessful candidate CVs (<code>RET-04</code>), 7-day deactivated biometric templates &amp; 30-day raw GPS purge (<code>RET-10</code>), 30-day support attachment purge (<code>RET-11</code>), 0-day ZDR LLM prompts (<code>RET-12</code>), 30-day CCTV overwrite (<code>RET-14</code>), and 15-day raw rights ID proof deletion (<code>RET-15A</code>).</li>
+          </ul>
+
+          <h3 id="rights-sop">6.1 Five-Stage Rights SOP: Branch 4A vs. 4B &amp; Rule 10/11 Representation</h3>
+          <p>
+            Backed by <strong>18 legal guardrails (<code>GOV-01</code>–<code>GOV-18</code>)</strong> and <strong>10 synthetic test scenarios (<code>DPR-SIM-001</code>–<code>010</code>)</strong>, the Rights &amp; Grievance SOP (<code>STG-01</code> to <code>STG-05</code>) enforces critical statutory distinctions that most playbooks miss:
+          </p>
+          <div class="callout callout-legal">
+            <strong>Three High-Precision Statutory Distinctions in Module 04:</strong>
+            <ul style="margin: 10px 0 0 18px; list-style: disc; font-size: 0.94rem;">
+              <li><strong>Stage 4A (<code>Section 11/12</code> &amp; <code>Section 8(3)</code>) vs. Stage 4B (<code>Section 8(7)</code>):</strong> Under <code>Section 12(3)</code>, erasure can be declined if retention is necessary for the <em>specified purpose</em> OR compliance with law. Under <code>Section 8(7)</code> (consent withdrawal or purpose end), the specified-purpose exception does <strong>not</strong> apply—only compliance with law applies, and Data Processors must cascade erasure. Meanwhile, employee payroll corrections under <code>Section 7(i)</code> (<code>DPR-SIM-003</code>) are routed through <code>Section 8(3)</code> accuracy rather than over-claiming <code>Section 12</code> (which tracks prior consent / <code>s.7(a)</code>).</li>
+              <li><strong>Three-Case Marketing Suppression (<code>RET-13A</code> / <code>GOV-17</code>):</strong> Distinguishes (1) channel opt-out, (2) full <code>Section 8(7)</code> erasure on consent withdrawal, and (3) post-erasure suppression identifiers—requiring a separate documented legal-basis approval (or genuine anonymisation), because an internal suppression list is not automatically a statutory exception under <code>s.8(7)</code>.</li>
+              <li><strong>Child, Lawful Guardian &amp; Adult Dependant Boundaries (<code>DPR-SIM-008</code>–<code>010</code>):</strong> <code>Rule 10</code> (parent) and <code>Rule 11</code> (lawful guardian under <code>S.O. 5458(E)</code>) govern <code>Section 9</code> verifiable consent and do <strong>not</strong> automatically establish general <code>Section 11–14</code> rights-representation authority without checking custody/court-order scope. Ordinary adult dependants on employee health cover (<code>PA-015</code>) are independent Data Principals—employees cannot unilaterally exercise rights on their behalf. Every rights response embeds mandatory <code>Rule 9</code> business contact details and respects the <code>Rule 14(3)</code> ≤90-day published grievance ceiling.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════
+             7. MODULE 05 — PRIVACY OPS, NOTICES & ROADMAP
+        ═══════════════════════════════════════════ -->
+        <section id="module-05">
+          <h2>7. Module 05: Privacy Operations, Notices, Consent UX &amp; 30-60-90 Roadmap</h2>
+          <p>
+            Workbook: <code>05_AsterHR_Privacy_Operations_Notices_Remediation.xlsx</code> (<code>v2.1 Final</code>, 8 tabs: <em>Start Here, Privacy Notice, Notice Mapping, Consent UX, Consent Tests &amp; Evidence, Governance RACI, 30-60-90 Roadmap, Sources &amp; Legal</em>).
+          </p>
+          <p>
+            Module 05 converts the preceding four workbooks into deployable privacy operations across the <strong>165-day runway from 29 November 2026 to 13 May 2027</strong>:
+          </p>
+          <ul>
+            <li><strong>Itemised Notices &amp; Language Accessibility (<code>NTC-01</code>–<code>NTC-06</code>):</strong> 35 draft sections across 6 audience-specific notice components mapped to all 33 PAs, built for <code>Section 5(1) / Rule 3</code> itemised disclosures, <code>Section 5(3)</code> English + all <strong>22 Eighth Schedule languages</strong>, and <code>Section 5(2)</code> retrospective notice delivery (<code>RMD-026</code> / <code>CT-025</code>) to legacy consent cohorts collected prior to 13 May 2027.</li>
+            <li><strong>Fail-Closed Consent &amp; Cookie UX Specification:</strong> Symmetric first-layer banner (<em>Accept All</em>, <em>Reject Non-Essential</em>, <em>Manage Preferences</em> with zero pre-ticked toggles), fail-closed tag/SDK gating where <code>unknown</code> or unavailable consent state blocks all optional analytics/marketing scripts (<code>VND-08</code>), comparable-ease withdrawal under <code>Section 6(4)</code>, and a minimised <code>Section 6(10)</code> proof ledger (<code>RET-15D</code>). Verified by <strong>25 manual test cases (<code>CT-001</code>–<code>CT-025</code>, all Not Run)</strong>.</li>
+            <li><strong>16-Workstream Governance RACI &amp; 26-Action Remediation Roadmap:</strong> Assigns R/A/C/I accountability across 7 roles (Business/Product, Privacy/Legal, InfoSec, Procurement, HR, Customer Success, Executive Sponsor) and sequences 26 formula-dated actions across <strong>Days 1–30 (12 actions), Days 31–60 (6 actions), Days 61–90 (5 actions), and Pre-13 May 2027 (3 actions)</strong>—flagging <strong>12 Critical priority gates</strong> and <strong>37 planned evidence items (<code>M05-EV-001</code>–<code>037</code>)</strong>.</li>
+          </ul>
+        </section>
+
+        <!-- ═══════════════════════════════════════════
+             8. CROSS-MODULE ARCHITECTURE & LIMITATIONS
+        ═══════════════════════════════════════════ -->
+        <section id="cross-module-architecture">
+          <h2>8. Cross-Module Reconciliation &amp; Production Readiness</h2>
+          <p>
+            Every module in the AsterHR DPDP Compliance Suite links deterministically by ID so auditors, privacy leads, and engineering owners can trace a single statutory obligation from purpose inventory through risk assessment, vendor contracting, disposal, and notice delivery:
+          </p>
+
+          <div class="compliance-matrix-wrap" style="margin: 24px 0 32px;">
+            <table class="compliance-table">
+              <thead>
+                <tr>
+                  <th>Module</th>
+                  <th>Workbook Baseline</th>
+                  <th>Primary Artefacts</th>
+                  <th>Planned Evidence Pointers</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="matrix-sec">Module 01</span></td>
+                  <td><code>v3.3 Final</code> (7 sheets)</td>
+                  <td>33 Processing Activities (<code>PA-001</code>–<code>033</code>), 20 Validation Items (<code>VQ-001</code>–<code>020</code>)</td>
+                  <td><strong>136</strong> (<code>EV-001</code>–<code>136</code>)</td>
+                </tr>
+                <tr>
+                  <td><span class="matrix-sec">Module 02</span></td>
+                  <td><code>v2.4 Final</code> (8 sheets)</td>
+                  <td>33 Triage Decisions, 6 DPIA Workstreams (2 drafted + 4 queued), 2 Enhanced Screenings</td>
+                  <td><strong>38</strong> tracked pointers</td>
+                </tr>
+                <tr>
+                  <td><span class="matrix-sec">Module 03</span></td>
+                  <td><code>v2.4 Final</code> (8 sheets)</td>
+                  <td>8 Vendor Archetypes (<code>VND-01</code>–<code>08</code>), 15-Clause Gap Matrix, 11 Redlines (<code>RL-01</code>–<code>11</code>), 20 Actions</td>
+                  <td><strong>64</strong> planned requests</td>
+                </tr>
+                <tr>
+                  <td><span class="matrix-sec">Module 04</span></td>
+                  <td><code>v4.1 Final</code> (10 sheets)</td>
+                  <td>29 Retention Classes (<code>RET-01</code>–<code>23</code>), 18 Guardrails, 5-Stage Rights SOP, 10 Test Cases (<code>DPR-SIM-001</code>–<code>010</code>)</td>
+                  <td><strong>56</strong> (<code>M04-EV-001</code>–<code>056</code>)</td>
+                </tr>
+                <tr>
+                  <td><span class="matrix-sec">Module 05</span></td>
+                  <td><code>v2.1 Final</code> (8 sheets)</td>
+                  <td>6 Notice Components (35 sections), Consent UX, 25 Tests (<code>CT-001</code>–<code>025</code>), 16 RACI Rows, 26 Roadmap Tasks</td>
+                  <td><strong>37</strong> (<code>M05-EV-001</code>–<code>037</code>)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="callout callout-success">
+            <strong>Explore the Complete Five-Workbook Suite on OneDrive:</strong><br>
+            All five Excel workbooks—complete with formula-driven dashboards, charts, full 33-row PA tables, DPIA risk matrices, vendor redline text, retention schedules, rights test cases, and the 30-60-90 roadmap—are available in the shared OneDrive folder:<br>
+            <a href="https://1drv.ms/f/c/4720569ff80dc33d/IgA3IrHltD9oRKKbVoeja3bJAY3gBVbYuNRHOCqdTDp-jyY?e=sQLXWJ" target="_blank" rel="noopener" style="color: #fff; font-weight: 700; text-decoration: underline; display: inline-block; margin-top: 8px;">
+              Open AsterHR_DPDP_Compliance_Suite_LawXTech on OneDrive ↗
+            </a>
+          </div>
+        </section>
+
+      </article>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand-wrap">
+        <span class="brand-badge" style="width: 26px; height: 26px; font-size: 0.85rem;">⚖️</span>
+        <span>LawXTech · Tarun Bhatia</span>
+      </div>
+      <div>
+        Bridging Statutory Privacy Law with Cloud Security Implementation.
+      </div>
+      <div>
+        © 2026 Tarun Bhatia · lawxtech.in
+      </div>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

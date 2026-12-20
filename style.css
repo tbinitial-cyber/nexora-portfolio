@@ -447,6 +447,81 @@ pre { font-family: var(--font-mono); }
   background: rgba(16, 185, 129, 0.06); border-color: rgba(16, 185, 129, 0.25);
   color: #a7f3d0;
 }
+.callout-warning {
+  background: rgba(245, 158, 11, 0.07); border-color: rgba(245, 158, 11, 0.3);
+  color: #fde68a;
+}
+.callout-warning strong { color: #fff; }
+
+/* ── Suite Metrics & OneDrive Workbook Hub ── */
+.suite-kpi-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 14px; margin: 28px 0 36px;
+}
+.suite-kpi-box {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius-sm); padding: 16px;
+}
+.suite-kpi-num {
+  font-size: 1.65rem; font-weight: 800; color: var(--accent-cyan);
+  font-family: var(--font-mono); line-height: 1.1;
+}
+.suite-kpi-lbl {
+  font-size: 0.78rem; color: var(--text-2); margin-top: 6px; line-height: 1.4;
+}
+.onedrive-hub {
+  margin: 32px 0 40px; padding: 28px;
+  background: linear-gradient(135deg, rgba(0, 120, 212, 0.12), rgba(139, 92, 246, 0.08));
+  border: 1px solid rgba(0, 180, 216, 0.35); border-radius: var(--radius-md);
+}
+.onedrive-hub-top {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  gap: 20px; flex-wrap: wrap; margin-bottom: 22px;
+}
+.workbook-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 16px;
+}
+.workbook-card {
+  background: var(--bg-1); border: 1px solid var(--border);
+  border-radius: var(--radius-sm); padding: 20px;
+  display: flex; flex-direction: column; gap: 10px;
+  transition: var(--transition);
+}
+.workbook-card:hover {
+  border-color: var(--border-hover); transform: translateY(-2px);
+}
+.wb-top {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+}
+.wb-mod {
+  font-size: 0.7rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.08em; padding: 2px 8px; border-radius: 999px;
+  background: rgba(0, 120, 212, 0.18); color: #7dd3fc;
+  border: 1px solid rgba(0, 120, 212, 0.35);
+}
+.wb-ver {
+  font-size: 0.72rem; font-family: var(--font-mono); color: var(--text-3);
+}
+.wb-title {
+  font-size: 1rem; font-weight: 700; color: var(--text-0); line-height: 1.35;
+}
+.wb-file {
+  font-size: 0.73rem; font-family: var(--font-mono); color: var(--accent-cyan);
+  word-break: break-all;
+}
+.wb-desc {
+  font-size: 0.85rem; color: var(--text-2); line-height: 1.55;
+}
+.wb-meta {
+  font-size: 0.76rem; color: var(--text-3); margin-top: auto; padding-top: 8px;
+  border-top: 1px solid var(--border); display: flex; align-items: center;
+  justify-content: space-between; gap: 8px; flex-wrap: wrap;
+}
+.wb-link {
+  color: var(--accent-cyan); font-weight: 600; font-size: 0.8rem;
+}
+.wb-link:hover { color: #fff; text-decoration: underline; }
 
 /* ── Code Display Block ── */
 .code-block {
